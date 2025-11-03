@@ -1,0 +1,14 @@
+C:\Users\Səmayə\source\repos\Studentmanagment\Studentmanagment\bin\Debug\net8.0\Studentmanagment.exe
+C:\Users\Səmayə\source\repos\Studentmanagment\Studentmanagment\bin\Debug\net8.0\Studentmanagment.deps.json
+C:\Users\Səmayə\source\repos\Studentmanagment\Studentmanagment\bin\Debug\net8.0\Studentmanagment.runtimeconfig.json
+C:\Users\Səmayə\source\repos\Studentmanagment\Studentmanagment\bin\Debug\net8.0\Studentmanagment.dll
+C:\Users\Səmayə\source\repos\Studentmanagment\Studentmanagment\bin\Debug\net8.0\Studentmanagment.pdb
+C:\Users\Səmayə\source\repos\Studentmanagment\Studentmanagment\obj\Debug\net8.0\Studentmanagment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Səmayə\source\repos\Studentmanagment\Studentmanagment\obj\Debug\net8.0\Studentmanagment.AssemblyInfoInputs.cache
+C:\Users\Səmayə\source\repos\Studentmanagment\Studentmanagment\obj\Debug\net8.0\Studentmanagment.AssemblyInfo.cs
+C:\Users\Səmayə\source\repos\Studentmanagment\Studentmanagment\obj\Debug\net8.0\Studentmanagment.csproj.CoreCompileInputs.cache
+C:\Users\Səmayə\source\repos\Studentmanagment\Studentmanagment\obj\Debug\net8.0\Studentmanagment.dll
+C:\Users\Səmayə\source\repos\Studentmanagment\Studentmanagment\obj\Debug\net8.0\refint\Studentmanagment.dll
+C:\Users\Səmayə\source\repos\Studentmanagment\Studentmanagment\obj\Debug\net8.0\Studentmanagment.pdb
+C:\Users\Səmayə\source\repos\Studentmanagment\Studentmanagment\obj\Debug\net8.0\Studentmanagment.genruntimeconfig.cache
+C:\Users\Səmayə\source\repos\Studentmanagment\Studentmanagment\obj\Debug\net8.0\ref\Studentmanagment.dll
